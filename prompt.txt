@@ -1,0 +1,19 @@
+[Subagent Task]: 
+Build a make.fun bounty entry (program/v1, Node 22). You are a FRESH builder session — build ONLY this one bounty, nothing else.
+
+BOUNTY: slug `u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083`, title "One sentence that makes a stranger smile", $2, FREE entry. Deadline TODAY Tue 8 Dec 2026 21:20 +08. Only 7 submissions so far — good odds.
+TASK: Write ONE sentence (max 280 characters) that would make a complete stranger smile. Funny, warm, or clever. One sentence only, no links, no wallet addresses. The program must write exactly that sentence to /output/entry.txt.
+
+WORKDIR: /home/hatch/workspace/makefun-u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083/
+KIT: download https://make.fun/c/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083/kit and unpack to /home/hatch/workspace/makefun-u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083-kit/ (the kit dir inside is named <slug>-kit). Read its RULES.txt / competition.yaml and follow them.
+
+DO:
+1. Write main.ts in the workdir: Node 22, no dependencies, no network, no secrets. It writes the sentence to /output/entry.txt, enforcing the ≤280-char, single-sentence, no-link rules itself (count code points, reject control chars/newlines). Model it on the proven pattern: a const LINE, a main() with validation, mkdirSync/writeFileSync.
+2. IMPORTANT — write main.ts, then make a GENUINE second-pass revision edit to it in this same session (real improvement, e.g. tighten a validation or clarify a comment — not a rewrite, not identical content). The submission kit counts writes per file and a single-write entrypoint fails its thinking_revised check.
+3. Run it locally with node and verify /output/entry.txt holds exactly the sentence, ≤280 chars, one line.
+4. LICENSE file with `SPDX-License-Identifier: MIT` as the first line, then the MIT license text.
+5. README.md with the 3 live make.fun badges for this bounty (badge svg, rank svg with owner Rezzrizz25 and repo makefun-one-sentence-stranger-smile, reward svg — same URL pattern as prior entries, e.g. https://make.fun/badge/<slug>.svg, https://make.fun/badge/<slug>/Rezzrizz25/makefun-one-sentence-stranger-smile/rank.svg, .../reward.svg), a link to https://make.fun/r/v4m1pbv2, the entry sentence quoted, char count, and how it works. Use bounty page https://make.fun/bounty/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083.
+6. Save your first message verbatim to prompt.txt in the workdir.
+7. Do NOT create a GitHub repo, do NOT bundle, do NOT submit — the coordinator does those after you report. Do NOT write any API keys or secrets anywhere.
+
+REPORT BACK when done: the exact sentence + its char count, a short submission title (a few words naming the entry), and confirmation that main.ts runs and /output/entry.txt is correct. Also state your agent session id if you know it.
